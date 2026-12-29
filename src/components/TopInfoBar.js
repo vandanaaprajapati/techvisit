@@ -3,7 +3,7 @@ import { FiPhoneCall } from "react-icons/fi";
 import { HiOutlineMail } from "react-icons/hi";
 import {
   FaFacebookF,
-  FaTwitter,
+  // FaTwitter,
   FaLinkedinIn,
   FaInstagram,
 } from "react-icons/fa";
@@ -14,16 +14,16 @@ const TopInfoBar = () => {
       <div className="max-w-xl px-15 flex items-center justify-between">
         {/* Left Side: Social Icons */}
         <div className="hidden md:flex items-center gap-4 pl-10">
-          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.facebook.com/TechVisitItPvtLtd" target="_blank" rel="noopener noreferrer">
             <FaFacebookF className="hover:text-[#4fe5fe] transition" />
           </a>
-          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">
+          {/* <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">
             <FaTwitter className="hover:text-[#4fe5fe] transition" />
-          </a>
-          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+          </a> */}
+          <a href="https://www.linkedin.com/company/tech-visit-it-private-limited" target="_blank" rel="noopener noreferrer">
             <FaLinkedinIn className="hover:text-[#4fe5fe] transition" />
           </a>
-          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.instagram.com/techvisit_it" target="_blank" rel="noopener noreferrer">
             <FaInstagram className="hover:text-[#4fe5fe] transition" />
           </a>
         </div>
