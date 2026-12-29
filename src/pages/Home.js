@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React from 'react'
 import BannerSection from '../components/BannerSection'
 import GridSection from '../components/GridSection'
 import InfoCard from '../components/InfoCard'
@@ -14,41 +14,6 @@ import LogoCarousel from '../components/LogoCarousel'
 import ClientGrid from '../components/ClientGrid'
 // import ProductCard from '../components/ProductCard'
 const Home = () => {
-  const [activeCardId, setActiveCardId] = useState(null);
-
-const products = [
-  {
-    id: 1,
-    title: "3-in-1 Wireless Charger",
-    image: img3,
-    features: [
-      "15W Qi2 Wireless Charging – Fast and efficient charging",
-      "Supports StandBy Mode – Style your iPhone display",
-      "40W Power Supply Included with USB-C cable",
-      "Case-Friendly – Works with MagSafe & other cases up to 3mm",
-      "Made from post-consumer recycled materials",
-      "Ships in 100% plastic-free packaging",
-      "2-Year Warranty for peace of mind",
-      "$2,500 Connected Equipment Warranty"
-    ],
-  },  {
-    id: 2,
-    title: "3-in-1 Wireless Charger",
-    image: img3,
-    features: [
-      "15W Qi2 Wireless Charging – Fast and efficient charging",
-      "Supports StandBy Mode – Style your iPhone display",
-      "40W Power Supply Included with USB-C cable",
-      "Case-Friendly – Works with MagSafe & other cases up to 3mm",
-      "Made from post-consumer recycled materials",
-      "Ships in 100% plastic-free packaging",
-      "2-Year Warranty for peace of mind",
-      "$2,500 Connected Equipment Warranty"
-    ],
-  },
-];
-
-
   const cardData = [
   {
     title: "CYBER SECURITY",
